@@ -1,0 +1,110 @@
+@layer tailwind-base, antd;
+
+@layer tailwind-base {
+  @tailwind base;
+}
+
+@tailwind components;
+@tailwind utilities;
+
+th {
+  overflow-wrap: normal !important;
+  white-space: normal !important;
+  word-break: keep-all !important;
+}
+
+
+.ant-select-selection-item {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  display: block !important;
+}
+
+.ql-toolbar.ql-snow {
+  @apply border-b-0 rounded-t-lg border-gray-200;
+}
+
+.ql-container.ql-snow {
+  @apply border-t-0 rounded-b-lg border-gray-200;
+  ;
+}
+
+.template-modal .epis-modal {
+  top: 0 !important;
+  max-width: 100vw !important;
+  width: 100vw !important;
+  /* height: 100vh !important; */
+  margin: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.template-modal .epis-modal>div {
+  height: 100% !important;
+}
+
+.template-modal .epis-modal-content {
+  height: calc(100% - 35px) !important;
+  padding: 0 !important;
+}
+
+.template-modal .epis-modal-body {
+  height: 100% !important;
+}
+
+.template-modal .epis-modal-header {
+  padding: 4px 8px !important;
+}
+
+.epis-tabs-tab-active .store-template-link {
+  color: #1677ff;
+}
+
+.ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  display: block;
+}
+
+.template-modal .epis-modal {
+  top: 0 !important;
+  max-width: 100vw !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  margin: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.template-modal .epis-modal > div{
+  height: 100% !important;
+}
+
+.template-modal .epis-modal-content {
+  height: calc(100% - 35px) !important;
+  padding: 0 !important;
+}
+
+.template-modal .epis-modal-body {
+  height: 100% !important;
+}
+
+.template-modal .epis-modal-header {
+  padding: 4px 8px !important;
+}
+
+.epis-tabs-tab-active .store-template-link {
+  color: #1677ff;
+}
+
+.ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  display: block;
+}
+
+
+.text-w-500px .epis-select-selection-item{
+  max-width: 450px !important;
+}

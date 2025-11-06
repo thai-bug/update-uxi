@@ -1,0 +1,7 @@
+export enum TEMPLATE_STATUS {
+  PENDING = 1,
+  DEPLOYING = 2,
+  DEPLOYED = 3,
+  INACTIVE = 4,
+  ERROR = 1000,
+}

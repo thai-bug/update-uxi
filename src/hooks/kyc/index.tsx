@@ -1,0 +1,1 @@
+export { useGetKYCRequirements } from "./useGetKYCRequirements";
